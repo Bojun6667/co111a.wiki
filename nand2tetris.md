@@ -41,6 +41,16 @@ Nand2tetris的網址:[nand2tetris](https://www.nand2tetris.org/course)
 <br>
 
 ### Chapter3
+#### Bit
+![image](https://user-images.githubusercontent.com/99935026/210622735-0693bc16-ab34-41fa-89c3-27f33a60ae5d.png)
+#### Register
+![image](https://user-images.githubusercontent.com/99935026/210622916-c13dfe20-024b-4593-a97c-d831e644878b.png)
+#### RAM
+![image](https://user-images.githubusercontent.com/99935026/210623150-baa9fcf7-b1d3-48d3-a38f-ce5d765d2855.png)
+#### DFF
+![image](https://user-images.githubusercontent.com/99935026/210623256-f479bb28-8c6f-44d3-91af-32ba9ec04c54.png)
+
+<br>
 
 ### Chapter4
 
