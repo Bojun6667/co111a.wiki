@@ -1,5 +1,5 @@
 ### verilog維基百科:[verilog](https://zh.wikipedia.org/zh-tw/Verilog)
-#### iverilog 指令
+#### verilog 語法測試
 
 moudule hello;
 initial
@@ -22,6 +22,8 @@ end
 
 emoudule
 ```
+
+#### iverilog指令
 
 iverilog -o 輸出檔案名稱 輸入檔案名稱.v
 
