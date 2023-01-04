@@ -22,7 +22,6 @@ end
 
 emoudule
 ```
-
 #### iverilog指令
 
 iverilog -o 輸出檔案名稱 輸入檔案名稱.v
